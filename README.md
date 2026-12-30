@@ -1,7 +1,9 @@
 # Hi, I am Jakob.
 I am a Business Informatics student (5th semester) at the University of Hohenheim. I am currently focusing on developing my technical skills and will continue to update this page as I build more projects.
 
-I am currently working as a software developer at Mercedes-Benz, while simultaneously working at the university in the field of econometrics and empirical economic research.
+I am currently working as a software developer at Mercedes-Benz and also work for BackBone. At the university, I work in the field of econometrics and empirical economic research.
+
+I am also the co-founder of Kamzip, where my business partner Robert and I offer IT consulting and services.
 
 
 ## 🌐 Socials:
